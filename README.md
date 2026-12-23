@@ -4,7 +4,9 @@
 
 Chrome extension with a small helper for adjusting the volume of active Google Cast receivers on your local network. Probably works on Edge and some other browsers as well (untested).
 
-<img width="545" height="245" alt="image" src="https://github.com/user-attachments/assets/2381b6f7-255d-463f-84a9-bb4697d959f9" />
+<img width="546" height="618" alt="image" src="https://github.com/user-attachments/assets/31b30b8f-ab5c-45fb-b560-b55d5bc49e41" />
+
+
 
 Some streaming services, such as [Pluto TV channels](https://pluto.tv) and [Rakuten TV channels](https://www.rakuten.tv/live_channels) don't have a volume slider while casting. This extension fixes the problem. It controls the _Cast receiver's_ volume directly, not the _session's_ volume, so it will allow you to adjust current cast volume from any tab, and you do not even need access to the casting tab, browser, or device.
 
